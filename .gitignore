@@ -1,0 +1,4 @@
+reports/
+report.db
+.venv/
+__pycache__/
